@@ -269,6 +269,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [SynArt](https://github.com/vitorgalvao/alfred-workflows/tree/master/SynAnt) - Search for synonyms and antonms.
 - [Bear](https://github.com/drgrib/alfred-bear) - Streamlined note searching and creation for Bear using Alfred.
 - [Ulysses](https://github.com/robwalton/alfred-ulysses-workflow) - Search for sheets or groups from [Ulysses](https://ulyssesapp.com/).
+- [Slashtype](https://github.com/founden-bot/alfred-slashtype) - Search and paste your [Slashtype](https://slashtype.co) snippets, add new ones, and bring every Alfred snippet collection into one library that types on all your Macs.
 
 ## Meta
 
