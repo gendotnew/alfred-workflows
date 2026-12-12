@@ -269,6 +269,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [SynArt](https://github.com/vitorgalvao/alfred-workflows/tree/master/SynAnt) - Search for synonyms and antonms.
 - [Bear](https://github.com/drgrib/alfred-bear) - Streamlined note searching and creation for Bear using Alfred.
 - [Ulysses](https://github.com/robwalton/alfred-ulysses-workflow) - Search for sheets or groups from [Ulysses](https://ulyssesapp.com/).
+- [SnapApp](https://github.com/founden-bot/snapapp-alfred) - Capture screen regions, annotate the latest screenshot, or mark up clipboard images in [SnapApp](https://snapapp.im/).
 
 ## Meta
 
