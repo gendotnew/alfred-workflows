@@ -234,6 +234,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Screensharing](https://github.com/pstadler/alfred-screensharing) - Hosts with Screen Sharing enabled will be automatically discovered.
 - [Shhhhh!](https://github.com/skotzko/shhhhh) - Close all open system alerts (iCal, etc) without touching the mouse.
 - [Show network info](https://github.com/jeppestaerk/alfred-show-network-info) - Get your network information.
+- [SnapApp](https://github.com/founden-bot/snapapp-alfred) - Capture an area of the screen, or open the latest screenshot or a copied image, in [SnapApp](https://snapapp.im/)'s markup editor.
 - [Speak](https://github.com/mklement0/speak.awf) - Use OS X's TTS (text-to-speech) feature to speak text aloud.
 - [Bluetooth Controller](https://github.com/vegardinho/alfred_bluetooth_controller) - Manage bluetooth settings and connections.
 - [Bluetooth Switch](https://github.com/uchida/alfred-switch-bluetooth) - Quickly connect / disconnect Bluetooth devices.
