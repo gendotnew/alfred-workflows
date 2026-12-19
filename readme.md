@@ -282,6 +282,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Alfred Workflows](https://github.com/zenorocha/alfred-workflows)
 - [Awesome Alfred Workflows](https://github.com/derimagia/awesome-alfred-workflows)
 - [Awesome Alfred Workflows 2](https://github.com/alfred-workflows/awesome-alfred-workflows)
+- [Gold VM Manager](https://goldvmmanager.com/) - Run AI coding agents (Claude Code, Codex) in isolated VMs on macOS and Windows — each agent gets its own machine, proxy, and files.
 
 ## GitHub badge
 
