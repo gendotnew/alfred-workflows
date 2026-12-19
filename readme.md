@@ -151,6 +151,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Uninstall with Clean my Mac 3](http://www.packal.org/workflow/uninstall-cleanmymac-3) - Uninstall applications quickly using [Clean my Mac](https://macpaw.com/cleanmymac).
 - [Weather](https://github.com/jason0x43/alfred-weather) - Get latest weather for the day, week.
 - [Web Searches](https://github.com/nikitavoloboev/alfred-web-searches) - Search through any website on the web.
+- [Web Search Keywords](https://github.com/vecyang1/alfred-websearch) - Manage Alfred's custom web search keywords from the command line.
 - [Say-workflow](https://github.com/BaksiLi/AlfredWorkflows/tree/master/Index/say-workflow) - Read out something swiftly, a good reference for pronunciation.
 - [iMessage 2FA](https://github.com/squatto/alfred-imessage-2fa) - Find two-factor authentication codes in your recent iMessage messages.
 - [Things](https://github.com/xilopaint/alfred-things) - Interact with Things 3 using Alfred.
